@@ -105,6 +105,8 @@ A 2D classroom for TikTok LIVE. The teacher (Ms. Ngan, in an ao dai) runs a word
 - Class settings are read BEFORE the first class (the first line used to say the default name).
 - "Typed the right answer but it did not count" (fixed 2026-11-07): the early-answer check now only measures clock skew from comments with a real TikTok timestamp (`ChatIn.realTime`; test events carry `test: true`) and only checks comments arriving in the first 3 s after the board shows (`earlyCheckWindowMs`). An answer with the right letters but missing accents does not use up the turn.
 - Two voices at once (fixed 2026-11-05): a dropped line is now fully cancelled. Open the stage page in ONE place only (LIVE Studio).
+- Single-file edition, app view (owner 2026-12-04): "Start class" opens a full-screen app view (`useAppShell` in `src/standalone/App.tsx`): the game box moves to `<body>`, the page behind is locked, the box follows `visualViewport` so the keyboard never makes the screen jump; stage on top, answer card below (landscape / desktop: card on the right). Only the answer card stays visible (question strip, answer box, quick replies incl. team picks, your name); simulated classmates, teacher controls, voice & tests and how to play are hidden in the ☰ menu (not removed). While typing on a phone the stage fills the width around the blackboard (`BOARD_Y`); the empty back row is not drawn (`VIS_H`). iPhone Safari 26+ gets bottom padding for its floating toolbar.
+- No web address of the original author on any page of the game (owner 2026-12-04). The MIT notice stays in LICENSE and as a comment at the top of the built HTML.
 
 ## Quick mode (owner approved 2026-11-05)
 

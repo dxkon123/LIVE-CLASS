@@ -156,7 +156,7 @@ const NAME = OFFLINE ? 'live-class-en-offline' : 'live-class-en';
 fs.writeFileSync(path.join(out, `${NAME}.js`), js);
 
 // ---------- 4. HTML ----------
-const html = `<!-- LIVE-CLASS English edition: single-file build. Paste this whole block into a Blogger post (HTML view) or any page. -->
+const html = `<!-- LIVE-CLASS English edition: single-file build. Paste this whole block into a Blogger post (HTML view) or any page. MIT License, Copyright (c) 2026 workaipvlinh-byte. -->
 <div id="live-class-en" style="width:100%;max-width:1100px;margin:0 auto;min-height:200px"></div>
 <script>
 ${js}
@@ -168,6 +168,11 @@ const page = `<!doctype html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#020617" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="LIVE-CLASS" />
 <title>LIVE-CLASS - Interactive Classroom Game Show (English)</title>
 <style>html,body{margin:0;background:#0b1020;}body{padding:12px 8px;}</style>
 </head>

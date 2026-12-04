@@ -38,7 +38,7 @@ Images load from this public GitHub repo through jsDelivr (with a raw.githubuser
 
 `dist-standalone/live-class-en-offline.html` has every image built in (~3 MB, no CDN needed). It is usually too big for a Blogger post, so host it as its own page (Cloudflare Pages, GitHub Pages, Netlify) or open it locally.
 
-**Phones:** the stage and the answer box are sized to fit the screen together, and while the keyboard is open the current question (letters, clue, sum, A–D options) and the time left are repeated right above the answer box. Tested on 280–480 px wide phones, landscape and tablets. The ⛶ button gives a full-screen view with the answer box underneath.
+**App view:** pressing **▶ Start class** opens the game full screen like an app: the stage on top, the answer card (question strip, answer box, quick replies, your name) underneath. The page behind stops scrolling, and when the phone keyboard opens the whole view shrinks above it and the stage zooms in on the blackboard, so you can watch and type at the same time. The **☰** button holds everything else: simulated classmates, teacher controls, voice & test buttons, how to play, full screen, and *Back to the page*. Tested on 280–480 px wide phones, landscape, tablets and desktop.
 
 Rebuild after editing: `node tools/build-standalone.mjs` (needs `esbuild`, `tailwindcss` and `react`, all installed by `npm install`).
 

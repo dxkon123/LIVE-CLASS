@@ -232,26 +232,9 @@ export function Dashboard({
           <Card title="About the project">
             <div className="space-y-2.5 text-sm text-slate-300">
               <p>
-                <b className="text-amber-300">LIVE-CLASS (v2.0, English edition)</b> — a fully automatic multi-topic classroom game show for TikTok LIVE, created by{' '}
-                <a
-                  href="https://duongbirken.deta.vn"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="font-semibold text-amber-400 underline decoration-amber-400/50 hover:text-amber-300"
-                >
-                  Duong Birken
-                </a>
-                .
+                <b className="text-amber-300">LIVE-CLASS (v2.0, English edition)</b> — a fully automatic multi-topic classroom game show for TikTok LIVE.
               </p>
               <div className="flex flex-wrap gap-2 pt-1">
-                <a
-                  href="https://duongbirken.deta.vn"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-amber-500 px-3.5 py-2 text-xs font-semibold text-slate-950 hover:bg-amber-400"
-                >
-                  🌐 Website: duongbirken.deta.vn
-                </a>
                 <a
                   href="/report"
                   target="_blank"
