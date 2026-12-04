@@ -38,7 +38,9 @@ Images load from this public GitHub repo through jsDelivr (with a raw.githubuser
 
 `dist-standalone/live-class-en-offline.html` has every image built in (~3 MB, no CDN needed). It is usually too big for a Blogger post, so host it as its own page (Cloudflare Pages, GitHub Pages, Netlify) or open it locally.
 
-**App view:** pressing **▶ Start class** opens the game full screen like an app: the stage on top, the answer card (question strip, answer box, quick replies, your name) underneath. The page behind stops scrolling, and when the phone keyboard opens the whole view shrinks above it and the stage zooms in on the blackboard, so you can watch and type at the same time. The **☰** button holds everything else: simulated classmates, teacher controls, voice & test buttons, how to play, full screen, and *Back to the page*. Tested on 280–480 px wide phones, landscape, tablets and desktop.
+**App view:** pressing **▶ Start class** opens the game full screen like an app: the stage on top, the answer card (question strip, answer box, quick replies, your name) underneath; with the phone held sideways the card sits on the right. The page behind stops scrolling. When the phone keyboard opens, the view shrinks above it and the stage zooms in on the blackboard, so you can watch and type at the same time. The **☰** button holds everything else: simulated classmates, teacher controls, voice & test buttons, how to play, full screen, and *Back to the page*.
+
+It also works on blogs with a **desktop theme** (Blogger desktop themes give phones a 1100 px wide page shown zoomed out): while the app view is open the game switches the page to phone width and switches it back when you leave. If a browser refuses, the game is still drawn at normal size. To keep your page setting untouched, add `<script>window.__LC_KEEP_VIEWPORT__ = true;</script>` before the pasted block.
 
 Rebuild after editing: `node tools/build-standalone.mjs` (needs `esbuild`, `tailwindcss` and `react`, all installed by `npm install`).
 

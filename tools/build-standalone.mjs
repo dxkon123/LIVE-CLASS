@@ -41,7 +41,7 @@ const input = `@import 'tailwindcss';\n${gameCss}\n${stageCss}\n
 :host { display: block !important; width: 100%; }
 .lc-root { all: initial; display: block; width: 100%; color: #e2e8f0; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 16px; line-height: 1.5; text-align: left; -webkit-text-size-adjust: 100%; tab-size: 4; }
 /* phones: iOS zooms into any text field under 16px when it gets focus; keep fields at 16px so the page never jumps */
-@media (max-width: 767px) { .lc-root input:not([type=range]), .lc-root select, .lc-root textarea { font-size: 16px !important; } }
+@media (max-width: 767px), (pointer: coarse) { .lc-root input:not([type=range]), .lc-root select, .lc-root textarea { font-size: 16px !important; } }
 /* the quick-reply row scrolls sideways on small screens: hide its scrollbar */
 .lc-quick { scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .lc-quick::-webkit-scrollbar { display: none; }
